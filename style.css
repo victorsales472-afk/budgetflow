@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0B1120;
+    color: #F8FAFC;
+    max-width: 950px;
+    display: flex;
+    margin: 0 auto;
+    padding: 32px 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cabeçalho */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar header {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+#Orcamento {
+    color: #94A3B8;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#input-limite {
+    background-color: #131C31;
+    color: #F8FAFC;
+    border: 1px solid #243049;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 6px 10px;
+    width: 110px;
+    outline: none;
+}
+
+/* Dashboard (Total e Meta lado a lado) */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 20px;
+}
+
+.card, .principal, .adicionar {
+    background-color: #131C31;
+    border: 1px solid #243049;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+/* Títulos pequenos dos blocos */
+.card > p:first-child,
+.principal > p:first-child,
+#adicionar-item > p:first-child,
+.desejos > p:first-child {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #94A3B8;
+    margin-bottom: 12px;
+}
+
+#valor {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Barra de Meta */
+#status-texto {
+    font-size: 14px;
+    font-weight: 600;
+    color: #10B981;
+}
+
+.status-verde { color: #10B981 !important; }
+.status-amarelo { color: #F59E0B !important; }
+.status-vermelho { color: #EF4444 !important; }
+
+.barra-fundo {
+    width: 100%;
+    height: 20px;
+    background-color: #163038;
+    border-radius: 999px;
+    margin-top: 14px;
+    overflow: hidden;
+}
+
+.barra-progresso {
+    height: 100%;
+    width: 0%;
+    background-color: #10B981;
+    border-radius: 999px;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+/* Vitrine de Produtos — Espaçamento entre os 4 cards */
+#produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.produto {
+    background-color: #0B1120;
+    border: 1px solid #243049;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    gap: 14px;
+}
+
+.produto img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produto span {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Botões */
+button {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4338CA;
+}
+
+/* Seção Adicionar e Lista de Desejos */
+.adicionar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#adicionar-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+#adicionar-item > p:first-child {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+#txt1, #txt2 {
+    background-color: #0B1120;
+    border: 1px solid #243049;
+    color: #F8FAFC;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#txt1:focus, #txt2:focus {
+    border-color: #4F46E5;
+}
+
+#lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+#lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 4px;
+    border-bottom: 1px solid #243049;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#lista li:last-child {
+    border-bottom: none;
+}
+
+#lista li.comprado span {
+    text-decoration: line-through;
+    color: #64748B;
+}
+
+.btn-remover {
+    background: none;
+    color: #EF4444;
+    padding: 4px 8px;
+    font-size: 16px;
+}
+
+.btn-remover:hover {
+    background-color: rgba(239, 68, 68, 0.12);
+}

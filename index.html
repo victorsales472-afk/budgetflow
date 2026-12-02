@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Itens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <header>BudgetFlow</header>
+        <p id="orcamento">Orçamento Limite: R$<input type="number" id="input-limite" value="2000"></p>
+    </div>
+        <div class="dashboard">
+        <div id="planejamento" class="card">
+            <p>TOTAL PLANEJADO</p>
+            <p id="valor">R$ 0,00</p>
+        </div>
+
+        <div id="meta" class="card">
+            <p>STATUS DA META</p>
+            <p id="status-texto">Dentro do orçamento (0%)</p>
+            <div class="barra-fundo">
+                <div id="barra-progresso" class="barra-progresso"></div>
+            </div>
+        </div>
+    </div>
+    <main class="principal">
+        <p>VITRINE DE PRODUTOS</p>
+        <div id="produtos"></div>
+    </main>
+    <section class="adicionar">
+        <div id="adicionar-item">
+            <p>ADICIONAR NOVO ITEM</p>
+            <input type="text" id="txt1" placeholder="Nome do item (Ex: Teclado Mecânico)">
+            <input type="number" id="txt2" placeholder="Valor (R$)">
+            <button id="bnt-adicionar">+ Adicionar Item</button>
+        </div>
+        <div class="desejos">
+            <p>SUA LISTA DE DESEJOS</p>
+            <ul id="lista"></ul>
+        </div> 
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
